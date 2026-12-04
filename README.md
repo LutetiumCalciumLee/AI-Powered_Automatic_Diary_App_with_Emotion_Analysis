@@ -28,13 +28,13 @@ Users export their KakaoTalk chat history as a TXT file using the “Export Chat
 
 ### Initial Planning — From April 2025
 
-The initial idea was developed for submission to the **Hanium Dream-Up (한이음 드림업)** program.
+The initial idea was developed for submission to the **Hanium Dream-Up (ICT Project Mentoring Program for University Students)** program.
 
 Although the proposal was not selected, the idea became the starting point for the subsequent project.
 
 ### Team Project Execution — June–August 2025
 
-The team further developed the idea through the **2025 Future Tomorrow Work Experience Program, Project Track**.
+The team further developed the idea through the **2025 Future Tomorrow Work Experience Program (Youth Work Experience Program), Project Track**.
 
 We created a prototype focused on generating diary entries and analyzing emotions from KakaoTalk conversations, with the results accessible through a mobile app.
 
