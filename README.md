@@ -83,8 +83,7 @@ Depression prevention was the project's planning objective. The emotional analys
 | Mobile App | Dart, Flutter |
 | Backend | Python, FastAPI |
 | AI Integration | OpenAI API |
-| Web Interface | HTML, CSS, JavaScript |
-| Web Visualization | D3.js, d3-cloud |
+| [Web Interface](https://github.com/LutetiumCalciumLee/AI-Powered_Automatic_Diary_App_with_Emotion_Analysis/tree/Web) | HTML, CSS, JavaScript |
 | Local Storage | SharedPreferences, browser localStorage |
 
 </details>
@@ -174,8 +173,7 @@ Depression prevention was the project's planning objective. The emotional analys
 | 모바일 앱 | Dart, Flutter |
 | 백엔드 | Python, FastAPI |
 | AI 연동 | OpenAI API |
-| 웹 화면 코드 | HTML, CSS, JavaScript |
-| 웹 시각화 | D3.js, d3-cloud |
+| [웹 화면 코드](https://github.com/LutetiumCalciumLee/AI-Powered_Automatic_Diary_App_with_Emotion_Analysis/tree/Web) | HTML, CSS, JavaScript |
 | 로컬 저장 | SharedPreferences, 브라우저 localStorage |
 
 </details>
