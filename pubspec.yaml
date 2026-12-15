@@ -1,0 +1,32 @@
+name: diairy
+description: "마음을 기록하는 자동 일기장 diAIry"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.13.0
+  cryptography: ^2.7.0
+  file_selector: ^1.0.4
+  http: ^1.6.0
+  path_provider: ^2.1.5
+  sembast: ^3.8.0
+  sembast_web: ^2.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Noto Sans KR
+      fonts:
+        - asset: assets/NotoSansKR-VF.ttf
+  assets:
+    - assets/OFL.txt
