@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta name="description" content="대화와 메모로 오늘을 돌아보는 나만의 일기장 diAIry">
+  <meta name="theme-color" content="#0079ef">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="diAIry">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <title>diAIry</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    body { margin: 0; background: #fff; }
+    #loading { position: fixed; inset: 0; display: grid; place-items: center;
+      font: 700 24px system-ui; color: #0079ef; letter-spacing: -1px; }
+  </style>
+</head>
+<body>
+  <div id="loading" role="status" aria-label="일기장 준비 중">diAIry</div>
+  <script>window.addEventListener('flutter-first-frame', () => document.getElementById('loading')?.remove());</script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
