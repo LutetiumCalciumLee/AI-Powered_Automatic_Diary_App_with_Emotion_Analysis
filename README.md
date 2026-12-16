@@ -76,7 +76,7 @@ Depression prevention was the project's planning objective. The emotional analys
 5. Review the generated diary and the original conversation.
 6. Save the diary and revisit previous entries.
 
-## Technologies Used in the Original Team Project
+## Technologies Used in the Team Project
 
 | Area | Technologies |
 | --- | --- |
@@ -145,7 +145,7 @@ Depression prevention was the project's planning objective. The emotional analys
 | 서무 | 프로젝트 진행에 필요한 행정 업무 지원 |
 | 총무 | 팀 운영과 관련된 총무 업무 담당 |
 
-## 기존 팀 프로젝트의 주요 기능
+## 팀 프로젝트 주요 기능
 
 | 기능 | 설명 |
 | --- | --- |
